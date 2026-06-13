@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-05T13:44:19 IST" name="ParallelSuite" finished-at="2026-05-05T13:45:25 IST" duration-ms="66461">
+    <groups>
+    </groups>
+    <test started-at="2026-05-05T13:44:19 IST" name="ChromeTest" finished-at="2026-05-05T13:45:25 IST" duration-ms="66461">
+      <class name="org.example.AppTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:org.example.AppTest@560348e6]" started-at="2026-05-05T13:44:19 IST" name="setUp" finished-at="2026-05-05T13:44:23 IST" duration-ms="4045" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="openAmazon()[pri:1, instance:org.example.AppTest@560348e6]" started-at="2026-05-05T13:44:23 IST" name="openAmazon" finished-at="2026-05-05T13:44:57 IST" duration-ms="33912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openAmazon -->
+        <test-method signature="verifySearchResult()[pri:2, instance:org.example.AppTest@560348e6]" started-at="2026-05-05T13:44:57 IST" name="verifySearchResult" finished-at="2026-05-05T13:44:57 IST" duration-ms="47" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchResult -->
+        <test-method signature="selectDropdown()[pri:3, instance:org.example.AppTest@560348e6]" started-at="2026-05-05T13:44:57 IST" name="selectDropdown" finished-at="2026-05-05T13:44:57 IST" duration-ms="509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectDropdown -->
+        <test-method signature="clickNewestArrival()[pri:4, instance:org.example.AppTest@560348e6]" started-at="2026-05-05T13:44:57 IST" name="clickNewestArrival" finished-at="2026-05-05T13:45:21 IST" duration-ms="23850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickNewestArrival -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.example.AppTest@560348e6]" started-at="2026-05-05T13:45:21 IST" name="tearDown" finished-at="2026-05-05T13:45:25 IST" duration-ms="4051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.example.AppTest -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- ParallelSuite -->
+</testng-results>
